@@ -183,6 +183,7 @@ My research interests include:
 ### Editorial Service
 ---
 - [Sustainable Horizons](https://www.sciencedirect.com/journal/sustainable-horizons) (Early Career Editorial Board Member) [[HTML]](https://www.sciencedirect.com/journal/sustainable-horizons/about/editorial-board)
+- [Systems](https://www.mdpi.com/journal/systems) (Early Career Editorial Board Member) [[HTML]](https://www.mdpi.com/journal/systems/early-career-editors?search=Xu+Xin)
 - [PLOS One](https://journals.plos.org/plosone/) (Academic Editor)
 - [Frontiers in Marine Science](https://www.frontiersin.org/journals/marine-science) (Guest Editor)
   - SI: Governance and Policy for Sustainable Port and Shipping Systems amid Climate Change and Uncertainty, 2026 (with  K. Chen, Z. Yang and W. Zhang) [[HTML]](https://www.frontiersin.org/research-topics/84172)
